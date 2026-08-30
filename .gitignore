@@ -1,0 +1,8 @@
+*.dll
+*.pdb
+*.mdb
+dist/
+obj/
+.vs/
+*.user
+*.suo
